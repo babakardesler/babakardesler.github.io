@@ -1,5 +1,2 @@
 User-agent: *
-Allow: /
-Disallow: /admin/
-
-Sitemap: https://babakardesler.github.io/sitemap.xml
+Disallow: /
